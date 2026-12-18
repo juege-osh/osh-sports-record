@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "locale": "zh-CN",
-  "generatedAt": "2026-12-17T21:15:11.160Z",
+  "generatedAt": "2026-12-18T00:44:25.587Z",
   "sports": [
     {
       "id": "nba",
@@ -19,7 +19,7 @@
           {
             "title": "NBA History: NBA Champions",
             "url": "https://www.nba.com/news/history-nba-champions",
-            "lastCheckedAt": "2026-12-17T21:15:11.355Z",
+            "lastCheckedAt": "2026-12-18T00:44:25.878Z",
             "httpStatus": 403,
             "reachable": false,
             "finalUrl": "https://www.nba.com/news/history-nba-champions",
@@ -69,7 +69,7 @@
         {
           "title": "NBA 历届冠军",
           "url": "https://www.nba.com/news/history-nba-champions",
-          "lastCheckedAt": "2026-12-17T21:15:11.355Z",
+          "lastCheckedAt": "2026-12-18T00:44:25.878Z",
           "httpStatus": 403,
           "reachable": false,
           "finalUrl": "https://www.nba.com/news/history-nba-champions",
@@ -95,7 +95,7 @@
           {
             "title": "All-Time WNBA Champions",
             "url": "https://www.wnba.com/all-time-wnba-champions/",
-            "lastCheckedAt": "2026-12-17T21:15:11.363Z",
+            "lastCheckedAt": "2026-12-18T00:44:25.936Z",
             "httpStatus": 403,
             "reachable": false,
             "finalUrl": "https://www.wnba.com/all-time-wnba-champions/",
@@ -145,7 +145,7 @@
         {
           "title": "WNBA 历届冠军",
           "url": "https://www.wnba.com/all-time-wnba-champions/",
-          "lastCheckedAt": "2026-12-17T21:15:11.363Z",
+          "lastCheckedAt": "2026-12-18T00:44:25.936Z",
           "httpStatus": 403,
           "reachable": false,
           "finalUrl": "https://www.wnba.com/all-time-wnba-champions/",
@@ -171,7 +171,7 @@
           {
             "title": "CBA 官方网站",
             "url": "https://www.cbaleague.com/",
-            "lastCheckedAt": "2026-12-17T21:15:12.554Z",
+            "lastCheckedAt": "2026-12-18T00:44:26.846Z",
             "httpStatus": 200,
             "reachable": true,
             "finalUrl": "https://www.cbaleague.com/",
@@ -221,7 +221,7 @@
         {
           "title": "CBA 官方网站",
           "url": "https://www.cbaleague.com/",
-          "lastCheckedAt": "2026-12-17T21:15:12.554Z",
+          "lastCheckedAt": "2026-12-18T00:44:26.846Z",
           "httpStatus": 200,
           "reachable": true,
           "finalUrl": "https://www.cbaleague.com/",
@@ -247,7 +247,7 @@
           {
             "title": "NFL Super Bowl LX recap",
             "url": "https://www.nfl.com/news/seahawks-patriots-in-super-bowl-lx-what-we-learned-from-seattle-s-29-13-win/",
-            "lastCheckedAt": "2026-12-17T21:15:11.930Z",
+            "lastCheckedAt": "2026-12-18T00:44:26.900Z",
             "httpStatus": 200,
             "reachable": true,
             "finalUrl": "https://www.nfl.com/news/seahawks-patriots-in-super-bowl-lx-what-we-learned-from-seattle-s-29-13-win",
@@ -257,7 +257,7 @@
           {
             "title": "Pro Football Reference Super Bowl winners",
             "url": "https://www.pro-football-reference.com/super-bowl/",
-            "lastCheckedAt": "2026-12-17T21:15:11.415Z",
+            "lastCheckedAt": "2026-12-18T00:44:25.842Z",
             "httpStatus": 403,
             "reachable": false,
             "finalUrl": "https://www.pro-football-reference.com/super-bowl/",
@@ -307,7 +307,7 @@
         {
           "title": "NFL Super Bowl LX",
           "url": "https://www.nfl.com/news/seahawks-patriots-in-super-bowl-lx-what-we-learned-from-seattle-s-29-13-win/",
-          "lastCheckedAt": "2026-12-17T21:15:11.930Z",
+          "lastCheckedAt": "2026-12-18T00:44:26.900Z",
           "httpStatus": 200,
           "reachable": true,
           "finalUrl": "https://www.nfl.com/news/seahawks-patriots-in-super-bowl-lx-what-we-learned-from-seattle-s-29-13-win",
@@ -317,7 +317,7 @@
         {
           "title": "Super Bowl winners",
           "url": "https://www.pro-football-reference.com/super-bowl/",
-          "lastCheckedAt": "2026-12-17T21:15:11.415Z",
+          "lastCheckedAt": "2026-12-18T00:44:25.842Z",
           "httpStatus": 403,
           "reachable": false,
           "finalUrl": "https://www.pro-football-reference.com/super-bowl/",
@@ -343,7 +343,7 @@
           {
             "title": "World Series winners",
             "url": "https://www.baseball-reference.com/postseason/world-series.shtml",
-            "lastCheckedAt": "2026-12-17T21:15:11.492Z",
+            "lastCheckedAt": "2026-12-18T00:44:25.895Z",
             "httpStatus": 200,
             "reachable": true,
             "finalUrl": "https://www.baseball-reference.com/postseason/world-series.shtml",
@@ -385,7 +385,7 @@
         {
           "title": "World Series winners",
           "url": "https://www.baseball-reference.com/postseason/world-series.shtml",
-          "lastCheckedAt": "2026-12-17T21:15:11.492Z",
+          "lastCheckedAt": "2026-12-18T00:44:25.895Z",
           "httpStatus": 200,
           "reachable": true,
           "finalUrl": "https://www.baseball-reference.com/postseason/world-series.shtml",
@@ -411,7 +411,7 @@
           {
             "title": "NHL Stanley Cup Champions",
             "url": "https://www.nhl.com/news/topic/playoffs/nhl-stanley-cup-champions-winners-complete-list-287705398",
-            "lastCheckedAt": "2026-12-17T21:15:11.768Z",
+            "lastCheckedAt": "2026-12-18T00:44:26.389Z",
             "httpStatus": 200,
             "reachable": true,
             "finalUrl": "https://www.nhl.com/news/topic/playoffs/nhl-stanley-cup-champions-winners-complete-list-287705398",
@@ -453,7 +453,7 @@
         {
           "title": "NHL 历届斯坦利杯冠军",
           "url": "https://www.nhl.com/news/topic/playoffs/nhl-stanley-cup-champions-winners-complete-list-287705398",
-          "lastCheckedAt": "2026-12-17T21:15:11.768Z",
+          "lastCheckedAt": "2026-12-18T00:44:26.389Z",
           "httpStatus": 200,
           "reachable": true,
           "finalUrl": "https://www.nhl.com/news/topic/playoffs/nhl-stanley-cup-champions-winners-complete-list-287705398",
@@ -479,15 +479,23 @@
           {
             "title": "Premier League title report",
             "url": "https://www.premierleague.com/en/news/4662306/arsenal-end-22-year-wait-for-premier-league-title/",
-            "lastCheckedAt": "2026-12-17T21:15:12.339Z",
-            "httpStatus": 200,
-            "reachable": true,
+            "lastCheckedAt": "2026-12-18T00:44:25.981Z",
+            "httpStatus": 403,
+            "reachable": false,
             "finalUrl": "https://www.premierleague.com/en/news/4662306/arsenal-end-22-year-wait-for-premier-league-title/",
-            "markerStatus": "verified",
-            "missingMarkers": []
+            "markerStatus": "unverified",
+            "missingMarkers": [
+              {
+                "label": "当前冠军：阿森纳",
+                "anyOf": [
+                  "Arsenal",
+                  "阿森纳"
+                ]
+              }
+            ]
           }
         ],
-        "needsReview": false
+        "needsReview": true
       },
       "historicalChampions": [
         {
@@ -521,15 +529,15 @@
         {
           "title": "Premier League 冠军报道",
           "url": "https://www.premierleague.com/en/news/4662306/arsenal-end-22-year-wait-for-premier-league-title/",
-          "lastCheckedAt": "2026-12-17T21:15:12.339Z",
-          "httpStatus": 200,
-          "reachable": true,
+          "lastCheckedAt": "2026-12-18T00:44:25.981Z",
+          "httpStatus": 403,
+          "reachable": false,
           "finalUrl": "https://www.premierleague.com/en/news/4662306/arsenal-end-22-year-wait-for-premier-league-title/",
           "markerStatus": "unverified",
           "missingMarkers": []
         }
       ],
-      "needsReview": false
+      "needsReview": true
     },
     {
       "id": "uefa-champions-league",
@@ -547,11 +555,11 @@
           {
             "title": "UEFA Champions League winners",
             "url": "https://www.uefa.com/uefachampionsleague/history/winners/",
-            "lastCheckedAt": "2026-12-17T21:15:11.839Z",
-            "httpStatus": 200,
-            "reachable": true,
+            "lastCheckedAt": "2026-12-18T00:44:26.087Z",
+            "httpStatus": 403,
+            "reachable": false,
             "finalUrl": "https://www.uefa.com/uefachampionsleague/history/winners/",
-            "markerStatus": "stale",
+            "markerStatus": "unverified",
             "missingMarkers": [
               {
                 "label": "当前冠军：巴黎圣日耳曼",
@@ -597,9 +605,9 @@
         {
           "title": "UEFA Champions League winners",
           "url": "https://www.uefa.com/uefachampionsleague/history/winners/",
-          "lastCheckedAt": "2026-12-17T21:15:11.839Z",
-          "httpStatus": 200,
-          "reachable": true,
+          "lastCheckedAt": "2026-12-18T00:44:26.087Z",
+          "httpStatus": 403,
+          "reachable": false,
           "finalUrl": "https://www.uefa.com/uefachampionsleague/history/winners/",
           "markerStatus": "unverified",
           "missingMarkers": []
@@ -623,15 +631,23 @@
           {
             "title": "UEFA Europa League winners",
             "url": "https://www.uefa.com/uefaeuropaleague/history/winners/",
-            "lastCheckedAt": "2026-12-17T21:15:14.389Z",
-            "httpStatus": 200,
-            "reachable": true,
+            "lastCheckedAt": "2026-12-18T00:44:26.118Z",
+            "httpStatus": 403,
+            "reachable": false,
             "finalUrl": "https://www.uefa.com/uefaeuropaleague/history/winners/",
-            "markerStatus": "verified",
-            "missingMarkers": []
+            "markerStatus": "unverified",
+            "missingMarkers": [
+              {
+                "label": "当前冠军：阿斯顿维拉",
+                "anyOf": [
+                  "Aston Villa",
+                  "阿斯顿维拉"
+                ]
+              }
+            ]
           }
         ],
-        "needsReview": false
+        "needsReview": true
       },
       "historicalChampions": [
         {
@@ -665,15 +681,15 @@
         {
           "title": "UEFA Europa League winners",
           "url": "https://www.uefa.com/uefaeuropaleague/history/winners/",
-          "lastCheckedAt": "2026-12-17T21:15:14.389Z",
-          "httpStatus": 200,
-          "reachable": true,
+          "lastCheckedAt": "2026-12-18T00:44:26.118Z",
+          "httpStatus": 403,
+          "reachable": false,
           "finalUrl": "https://www.uefa.com/uefaeuropaleague/history/winners/",
           "markerStatus": "unverified",
           "missingMarkers": []
         }
       ],
-      "needsReview": false
+      "needsReview": true
     },
     {
       "id": "fifa-world-cup-men",
@@ -691,7 +707,7 @@
           {
             "title": "FIFA World Cup champions",
             "url": "https://www.fifa.com/en/tournaments/mens/worldcup/articles/world-cup-champions-1982-2022-italy-argentina-germany-brazil-france-spain",
-            "lastCheckedAt": "2026-12-17T21:15:12.261Z",
+            "lastCheckedAt": "2026-12-18T00:44:27.297Z",
             "httpStatus": 200,
             "reachable": true,
             "finalUrl": "https://www.fifa.com/en/tournaments/mens/worldcup/articles/world-cup-champions-1982-2026-italy-argentina-germany-brazil-france-spain",
@@ -741,7 +757,7 @@
         {
           "title": "FIFA World Cup champions",
           "url": "https://www.fifa.com/en/tournaments/mens/worldcup/articles/world-cup-champions-1982-2022-italy-argentina-germany-brazil-france-spain",
-          "lastCheckedAt": "2026-12-17T21:15:12.261Z",
+          "lastCheckedAt": "2026-12-18T00:44:27.297Z",
           "httpStatus": 200,
           "reachable": true,
           "finalUrl": "https://www.fifa.com/en/tournaments/mens/worldcup/articles/world-cup-champions-1982-2026-italy-argentina-germany-brazil-france-spain",
@@ -767,7 +783,7 @@
           {
             "title": "FIFA Women's World Cup history",
             "url": "https://www.fifa.com/en/tournaments/womens/womensworldcup",
-            "lastCheckedAt": "2026-12-17T21:15:12.242Z",
+            "lastCheckedAt": "2026-12-18T00:44:27.099Z",
             "httpStatus": 200,
             "reachable": true,
             "finalUrl": "https://www.fifa.com/en/tournaments/womens/womensworldcup",
@@ -817,7 +833,7 @@
         {
           "title": "FIFA Women's World Cup",
           "url": "https://www.fifa.com/en/tournaments/womens/womensworldcup",
-          "lastCheckedAt": "2026-12-17T21:15:12.242Z",
+          "lastCheckedAt": "2026-12-18T00:44:27.099Z",
           "httpStatus": 200,
           "reachable": true,
           "finalUrl": "https://www.fifa.com/en/tournaments/womens/womensworldcup",
@@ -843,7 +859,7 @@
           {
             "title": "AFC Asian Cup",
             "url": "https://www.the-afc.com/en/national/afc_asian_cup.html",
-            "lastCheckedAt": "2026-12-17T21:15:12.622Z",
+            "lastCheckedAt": "2026-12-18T00:44:26.525Z",
             "httpStatus": 200,
             "reachable": true,
             "finalUrl": "https://www.the-afc.com/en/national/afc_asian_cup.html",
@@ -893,7 +909,7 @@
         {
           "title": "AFC Asian Cup",
           "url": "https://www.the-afc.com/en/national/afc_asian_cup.html",
-          "lastCheckedAt": "2026-12-17T21:15:12.622Z",
+          "lastCheckedAt": "2026-12-18T00:44:26.525Z",
           "httpStatus": 200,
           "reachable": true,
           "finalUrl": "https://www.the-afc.com/en/national/afc_asian_cup.html",
@@ -919,7 +935,7 @@
           {
             "title": "MLS Cup champions",
             "url": "https://www.mlssoccer.com/history/mls-cup",
-            "lastCheckedAt": "2026-12-17T21:15:12.695Z",
+            "lastCheckedAt": "2026-12-18T00:44:26.884Z",
             "httpStatus": 404,
             "reachable": false,
             "finalUrl": "https://www.mlssoccer.com/history/mls-cup",
@@ -969,7 +985,7 @@
         {
           "title": "MLS Cup history",
           "url": "https://www.mlssoccer.com/history/mls-cup",
-          "lastCheckedAt": "2026-12-17T21:15:12.695Z",
+          "lastCheckedAt": "2026-12-18T00:44:26.884Z",
           "httpStatus": 404,
           "reachable": false,
           "finalUrl": "https://www.mlssoccer.com/history/mls-cup",
@@ -995,7 +1011,7 @@
           {
             "title": "Formula 1 champions",
             "url": "https://www.formula1.com/en/results",
-            "lastCheckedAt": "2026-12-17T21:15:12.649Z",
+            "lastCheckedAt": "2026-12-18T00:44:26.633Z",
             "httpStatus": 200,
             "reachable": true,
             "finalUrl": "https://www.formula1.com/en/results/2026/races",
@@ -1013,7 +1029,7 @@
           {
             "title": "McLaren 2025 championship",
             "url": "https://www.mclaren.com/racing/heritage/formula-1/2025-championship/",
-            "lastCheckedAt": "2026-12-17T21:15:13.288Z",
+            "lastCheckedAt": "2026-12-18T00:44:28.188Z",
             "httpStatus": 200,
             "reachable": true,
             "finalUrl": "https://www.mclaren.com/racing/heritage/formula-1/2025-championship/",
@@ -1071,7 +1087,7 @@
             {
               "title": "Formula 1 records",
               "url": "https://www.formula1.com/",
-              "lastCheckedAt": "2026-12-17T21:15:12.636Z",
+              "lastCheckedAt": "2026-12-18T00:44:26.880Z",
               "httpStatus": 200,
               "reachable": true,
               "finalUrl": "https://www.formula1.com/en?b=en",
@@ -1093,7 +1109,7 @@
         {
           "title": "Formula 1 results",
           "url": "https://www.formula1.com/en/results",
-          "lastCheckedAt": "2026-12-17T21:15:12.649Z",
+          "lastCheckedAt": "2026-12-18T00:44:26.633Z",
           "httpStatus": 200,
           "reachable": true,
           "finalUrl": "https://www.formula1.com/en/results/2026/races",
@@ -1119,7 +1135,7 @@
           {
             "title": "Australian Open champions",
             "url": "https://ausopen.com/history/honour-roll",
-            "lastCheckedAt": "2026-12-17T21:15:12.772Z",
+            "lastCheckedAt": "2026-12-18T00:44:26.956Z",
             "httpStatus": 200,
             "reachable": true,
             "finalUrl": "https://ausopen.com/history/honour-roll",
@@ -1169,7 +1185,7 @@
         {
           "title": "Australian Open honour roll",
           "url": "https://ausopen.com/history/honour-roll",
-          "lastCheckedAt": "2026-12-17T21:15:12.772Z",
+          "lastCheckedAt": "2026-12-18T00:44:26.956Z",
           "httpStatus": 200,
           "reachable": true,
           "finalUrl": "https://ausopen.com/history/honour-roll",
@@ -1195,7 +1211,7 @@
           {
             "title": "Australian Open champions",
             "url": "https://ausopen.com/history/honour-roll",
-            "lastCheckedAt": "2026-12-17T21:15:12.772Z",
+            "lastCheckedAt": "2026-12-18T00:44:26.956Z",
             "httpStatus": 200,
             "reachable": true,
             "finalUrl": "https://ausopen.com/history/honour-roll",
@@ -1245,7 +1261,7 @@
         {
           "title": "Australian Open honour roll",
           "url": "https://ausopen.com/history/honour-roll",
-          "lastCheckedAt": "2026-12-17T21:15:12.772Z",
+          "lastCheckedAt": "2026-12-18T00:44:26.956Z",
           "httpStatus": 200,
           "reachable": true,
           "finalUrl": "https://ausopen.com/history/honour-roll",
@@ -1271,7 +1287,7 @@
           {
             "title": "Roland-Garros winners",
             "url": "https://www.rolandgarros.com/en-us/page/palmares-honour-roll-single-men",
-            "lastCheckedAt": "2026-12-17T21:15:13.468Z",
+            "lastCheckedAt": "2026-12-18T00:44:27.416Z",
             "httpStatus": 200,
             "reachable": true,
             "finalUrl": "https://www.rolandgarros.com/en-us/",
@@ -1321,7 +1337,7 @@
         {
           "title": "Roland-Garros men's honour roll",
           "url": "https://www.rolandgarros.com/en-us/page/palmares-honour-roll-single-men",
-          "lastCheckedAt": "2026-12-17T21:15:13.468Z",
+          "lastCheckedAt": "2026-12-18T00:44:27.416Z",
           "httpStatus": 200,
           "reachable": true,
           "finalUrl": "https://www.rolandgarros.com/en-us/",
@@ -1347,7 +1363,7 @@
           {
             "title": "Roland-Garros winners",
             "url": "https://www.rolandgarros.com/en-us/page/palmares-honour-roll-single-women",
-            "lastCheckedAt": "2026-12-17T21:15:13.550Z",
+            "lastCheckedAt": "2026-12-18T00:44:27.426Z",
             "httpStatus": 200,
             "reachable": true,
             "finalUrl": "https://www.rolandgarros.com/en-us/",
@@ -1397,7 +1413,7 @@
         {
           "title": "Roland-Garros women's honour roll",
           "url": "https://www.rolandgarros.com/en-us/page/palmares-honour-roll-single-women",
-          "lastCheckedAt": "2026-12-17T21:15:13.550Z",
+          "lastCheckedAt": "2026-12-18T00:44:27.426Z",
           "httpStatus": 200,
           "reachable": true,
           "finalUrl": "https://www.rolandgarros.com/en-us/",
@@ -1423,7 +1439,7 @@
           {
             "title": "Wimbledon roll of honour",
             "url": "https://www.wimbledon.com/en_GB/draws_archive/champions.html",
-            "lastCheckedAt": "2026-12-17T21:15:13.633Z",
+            "lastCheckedAt": "2026-12-18T00:44:27.540Z",
             "httpStatus": 200,
             "reachable": true,
             "finalUrl": "https://www.wimbledon.com/en_GB/about/history",
@@ -1473,7 +1489,7 @@
         {
           "title": "Wimbledon champions",
           "url": "https://www.wimbledon.com/en_GB/draws_archive/champions.html",
-          "lastCheckedAt": "2026-12-17T21:15:13.633Z",
+          "lastCheckedAt": "2026-12-18T00:44:27.540Z",
           "httpStatus": 200,
           "reachable": true,
           "finalUrl": "https://www.wimbledon.com/en_GB/about/history",
@@ -1499,7 +1515,7 @@
           {
             "title": "Wimbledon roll of honour",
             "url": "https://www.wimbledon.com/en_GB/draws_archive/champions.html",
-            "lastCheckedAt": "2026-12-17T21:15:13.633Z",
+            "lastCheckedAt": "2026-12-18T00:44:27.540Z",
             "httpStatus": 200,
             "reachable": true,
             "finalUrl": "https://www.wimbledon.com/en_GB/about/history",
@@ -1549,7 +1565,7 @@
         {
           "title": "Wimbledon champions",
           "url": "https://www.wimbledon.com/en_GB/draws_archive/champions.html",
-          "lastCheckedAt": "2026-12-17T21:15:13.633Z",
+          "lastCheckedAt": "2026-12-18T00:44:27.540Z",
           "httpStatus": 200,
           "reachable": true,
           "finalUrl": "https://www.wimbledon.com/en_GB/about/history",
@@ -1575,7 +1591,7 @@
           {
             "title": "US Open champions",
             "url": "https://www.usopen.org/en_US/visit/history/mschamps.html",
-            "lastCheckedAt": "2026-12-17T21:15:22.773Z",
+            "lastCheckedAt": "2026-12-18T00:44:37.100Z",
             "httpStatus": 0,
             "reachable": false,
             "finalUrl": "https://www.usopen.org/en_US/visit/history/mschamps.html",
@@ -1625,7 +1641,7 @@
         {
           "title": "US Open men's champions",
           "url": "https://www.usopen.org/en_US/visit/history/mschamps.html",
-          "lastCheckedAt": "2026-12-17T21:15:22.773Z",
+          "lastCheckedAt": "2026-12-18T00:44:37.100Z",
           "httpStatus": 0,
           "reachable": false,
           "finalUrl": "https://www.usopen.org/en_US/visit/history/mschamps.html",
@@ -1651,7 +1667,7 @@
           {
             "title": "US Open champions",
             "url": "https://www.usopen.org/en_US/visit/history/wschamps.html",
-            "lastCheckedAt": "2026-12-17T21:15:23.288Z",
+            "lastCheckedAt": "2026-12-18T00:44:37.297Z",
             "httpStatus": 0,
             "reachable": false,
             "finalUrl": "https://www.usopen.org/en_US/visit/history/wschamps.html",
@@ -1701,7 +1717,7 @@
         {
           "title": "US Open women's champions",
           "url": "https://www.usopen.org/en_US/visit/history/wschamps.html",
-          "lastCheckedAt": "2026-12-17T21:15:23.288Z",
+          "lastCheckedAt": "2026-12-18T00:44:37.297Z",
           "httpStatus": 0,
           "reachable": false,
           "finalUrl": "https://www.usopen.org/en_US/visit/history/wschamps.html",
@@ -1727,8 +1743,8 @@
           {
             "title": "Olympics Paris 2024 medal table",
             "url": "https://olympics.com/en/paris-2024/medals",
-            "lastCheckedAt": "2026-12-17T21:15:23.469Z",
-            "httpStatus": 0,
+            "lastCheckedAt": "2026-12-18T00:44:27.495Z",
+            "httpStatus": 403,
             "reachable": false,
             "finalUrl": "https://olympics.com/en/paris-2024/medals",
             "markerStatus": "unverified",
@@ -1777,8 +1793,8 @@
         {
           "title": "Paris 2024 medals",
           "url": "https://olympics.com/en/paris-2024/medals",
-          "lastCheckedAt": "2026-12-17T21:15:23.469Z",
-          "httpStatus": 0,
+          "lastCheckedAt": "2026-12-18T00:44:27.495Z",
+          "httpStatus": 403,
           "reachable": false,
           "finalUrl": "https://olympics.com/en/paris-2024/medals",
           "markerStatus": "unverified",
@@ -1809,7 +1825,7 @@
             {
               "title": "World Athletics Records",
               "url": "https://worldathletics.org/records/by-category/world-records",
-              "lastCheckedAt": "2026-12-17T21:15:14.515Z",
+              "lastCheckedAt": "2026-12-18T00:44:27.876Z",
               "httpStatus": 200,
               "reachable": true,
               "finalUrl": "https://www.worldathletics.org/en/stats/records",
@@ -1838,7 +1854,7 @@
             {
               "title": "World Athletics Records",
               "url": "https://worldathletics.org/records/by-category/world-records",
-              "lastCheckedAt": "2026-12-17T21:15:14.515Z",
+              "lastCheckedAt": "2026-12-18T00:44:27.876Z",
               "httpStatus": 200,
               "reachable": true,
               "finalUrl": "https://www.worldathletics.org/en/stats/records",
@@ -1867,7 +1883,7 @@
             {
               "title": "World Athletics Records",
               "url": "https://worldathletics.org/records/by-category/world-records",
-              "lastCheckedAt": "2026-12-17T21:15:14.515Z",
+              "lastCheckedAt": "2026-12-18T00:44:27.876Z",
               "httpStatus": 200,
               "reachable": true,
               "finalUrl": "https://www.worldathletics.org/en/stats/records",
@@ -1903,7 +1919,7 @@
             {
               "title": "World Athletics Records",
               "url": "https://worldathletics.org/records/by-category/world-records",
-              "lastCheckedAt": "2026-12-17T21:15:14.515Z",
+              "lastCheckedAt": "2026-12-18T00:44:27.876Z",
               "httpStatus": 200,
               "reachable": true,
               "finalUrl": "https://www.worldathletics.org/en/stats/records",
@@ -1932,7 +1948,7 @@
         {
           "title": "World Athletics Records",
           "url": "https://worldathletics.org/records/by-category/world-records",
-          "lastCheckedAt": "2026-12-17T21:15:14.515Z",
+          "lastCheckedAt": "2026-12-18T00:44:27.876Z",
           "httpStatus": 200,
           "reachable": true,
           "finalUrl": "https://www.worldathletics.org/en/stats/records",
@@ -1964,7 +1980,7 @@
             {
               "title": "World Athletics Records",
               "url": "https://worldathletics.org/records/by-category/world-records",
-              "lastCheckedAt": "2026-12-17T21:15:14.515Z",
+              "lastCheckedAt": "2026-12-18T00:44:27.876Z",
               "httpStatus": 200,
               "reachable": true,
               "finalUrl": "https://www.worldathletics.org/en/stats/records",
@@ -2000,7 +2016,7 @@
             {
               "title": "World Athletics Records",
               "url": "https://worldathletics.org/records/by-category/world-records",
-              "lastCheckedAt": "2026-12-17T21:15:14.515Z",
+              "lastCheckedAt": "2026-12-18T00:44:27.876Z",
               "httpStatus": 200,
               "reachable": true,
               "finalUrl": "https://www.worldathletics.org/en/stats/records",
@@ -2022,7 +2038,7 @@
             {
               "title": "World Athletics Records",
               "url": "https://worldathletics.org/records/by-category/world-records",
-              "lastCheckedAt": "2026-12-17T21:15:14.515Z",
+              "lastCheckedAt": "2026-12-18T00:44:27.876Z",
               "httpStatus": 200,
               "reachable": true,
               "finalUrl": "https://www.worldathletics.org/en/stats/records",
@@ -2044,7 +2060,7 @@
             {
               "title": "World Athletics Records",
               "url": "https://worldathletics.org/records/by-category/world-records",
-              "lastCheckedAt": "2026-12-17T21:15:14.515Z",
+              "lastCheckedAt": "2026-12-18T00:44:27.876Z",
               "httpStatus": 200,
               "reachable": true,
               "finalUrl": "https://www.worldathletics.org/en/stats/records",
@@ -2059,7 +2075,7 @@
         {
           "title": "World Athletics Records",
           "url": "https://worldathletics.org/records/by-category/world-records",
-          "lastCheckedAt": "2026-12-17T21:15:14.515Z",
+          "lastCheckedAt": "2026-12-18T00:44:27.876Z",
           "httpStatus": 200,
           "reachable": true,
           "finalUrl": "https://www.worldathletics.org/en/stats/records",
@@ -2091,7 +2107,7 @@
             {
               "title": "World Athletics Records",
               "url": "https://worldathletics.org/records/by-category/world-records",
-              "lastCheckedAt": "2026-12-17T21:15:14.515Z",
+              "lastCheckedAt": "2026-12-18T00:44:27.876Z",
               "httpStatus": 200,
               "reachable": true,
               "finalUrl": "https://www.worldathletics.org/en/stats/records",
@@ -2120,7 +2136,7 @@
             {
               "title": "World Athletics Records",
               "url": "https://worldathletics.org/records/by-category/world-records",
-              "lastCheckedAt": "2026-12-17T21:15:14.515Z",
+              "lastCheckedAt": "2026-12-18T00:44:27.876Z",
               "httpStatus": 200,
               "reachable": true,
               "finalUrl": "https://www.worldathletics.org/en/stats/records",
@@ -2149,7 +2165,7 @@
             {
               "title": "World Athletics Records",
               "url": "https://worldathletics.org/records/by-category/world-records",
-              "lastCheckedAt": "2026-12-17T21:15:14.515Z",
+              "lastCheckedAt": "2026-12-18T00:44:27.876Z",
               "httpStatus": 200,
               "reachable": true,
               "finalUrl": "https://www.worldathletics.org/en/stats/records",
@@ -2178,7 +2194,7 @@
             {
               "title": "World Athletics Records",
               "url": "https://worldathletics.org/records/by-category/world-records",
-              "lastCheckedAt": "2026-12-17T21:15:14.515Z",
+              "lastCheckedAt": "2026-12-18T00:44:27.876Z",
               "httpStatus": 200,
               "reachable": true,
               "finalUrl": "https://www.worldathletics.org/en/stats/records",
@@ -2200,7 +2216,7 @@
         {
           "title": "World Athletics Records",
           "url": "https://worldathletics.org/records/by-category/world-records",
-          "lastCheckedAt": "2026-12-17T21:15:14.515Z",
+          "lastCheckedAt": "2026-12-18T00:44:27.876Z",
           "httpStatus": 200,
           "reachable": true,
           "finalUrl": "https://www.worldathletics.org/en/stats/records",
@@ -2232,11 +2248,11 @@
             {
               "title": "World Aquatics Records",
               "url": "https://www.worldaquatics.com/swimming/records",
-              "lastCheckedAt": "2026-12-17T21:15:14.095Z",
-              "httpStatus": 200,
-              "reachable": true,
+              "lastCheckedAt": "2026-12-18T00:44:27.766Z",
+              "httpStatus": 401,
+              "reachable": false,
               "finalUrl": "https://www.worldaquatics.com/swimming/records",
-              "markerStatus": "stale",
+              "markerStatus": "unverified",
               "missingMarkers": [
                 {
                   "label": "男子 100 米自由泳 保持者",
@@ -2268,11 +2284,11 @@
             {
               "title": "World Aquatics Records",
               "url": "https://www.worldaquatics.com/swimming/records",
-              "lastCheckedAt": "2026-12-17T21:15:14.095Z",
-              "httpStatus": 200,
-              "reachable": true,
+              "lastCheckedAt": "2026-12-18T00:44:27.766Z",
+              "httpStatus": 401,
+              "reachable": false,
               "finalUrl": "https://www.worldaquatics.com/swimming/records",
-              "markerStatus": "stale",
+              "markerStatus": "unverified",
               "missingMarkers": [
                 {
                   "label": "男子 200 米自由泳 保持者",
@@ -2304,11 +2320,11 @@
             {
               "title": "World Aquatics Records",
               "url": "https://www.worldaquatics.com/swimming/records",
-              "lastCheckedAt": "2026-12-17T21:15:14.095Z",
-              "httpStatus": 200,
-              "reachable": true,
+              "lastCheckedAt": "2026-12-18T00:44:27.766Z",
+              "httpStatus": 401,
+              "reachable": false,
               "finalUrl": "https://www.worldaquatics.com/swimming/records",
-              "markerStatus": "stale",
+              "markerStatus": "unverified",
               "missingMarkers": [
                 {
                   "label": "女子 100 米自由泳 保持者",
@@ -2340,11 +2356,11 @@
             {
               "title": "World Aquatics Records",
               "url": "https://www.worldaquatics.com/swimming/records",
-              "lastCheckedAt": "2026-12-17T21:15:14.095Z",
-              "httpStatus": 200,
-              "reachable": true,
+              "lastCheckedAt": "2026-12-18T00:44:27.766Z",
+              "httpStatus": 401,
+              "reachable": false,
               "finalUrl": "https://www.worldaquatics.com/swimming/records",
-              "markerStatus": "stale",
+              "markerStatus": "unverified",
               "missingMarkers": [
                 {
                   "label": "女子 400 米自由泳 保持者",
@@ -2369,9 +2385,9 @@
         {
           "title": "World Aquatics Records",
           "url": "https://www.worldaquatics.com/swimming/records",
-          "lastCheckedAt": "2026-12-17T21:15:14.095Z",
-          "httpStatus": 200,
-          "reachable": true,
+          "lastCheckedAt": "2026-12-18T00:44:27.766Z",
+          "httpStatus": 401,
+          "reachable": false,
           "finalUrl": "https://www.worldaquatics.com/swimming/records",
           "markerStatus": "unverified",
           "missingMarkers": []
@@ -2401,11 +2417,11 @@
             {
               "title": "World Aquatics Records",
               "url": "https://www.worldaquatics.com/swimming/records",
-              "lastCheckedAt": "2026-12-17T21:15:14.095Z",
-              "httpStatus": 200,
-              "reachable": true,
+              "lastCheckedAt": "2026-12-18T00:44:27.766Z",
+              "httpStatus": 401,
+              "reachable": false,
               "finalUrl": "https://www.worldaquatics.com/swimming/records",
-              "markerStatus": "stale",
+              "markerStatus": "unverified",
               "missingMarkers": [
                 {
                   "label": "男子 200 米个人混合泳 保持者",
@@ -2437,11 +2453,11 @@
             {
               "title": "World Aquatics Records",
               "url": "https://www.worldaquatics.com/swimming/records",
-              "lastCheckedAt": "2026-12-17T21:15:14.095Z",
-              "httpStatus": 200,
-              "reachable": true,
+              "lastCheckedAt": "2026-12-18T00:44:27.766Z",
+              "httpStatus": 401,
+              "reachable": false,
               "finalUrl": "https://www.worldaquatics.com/swimming/records",
-              "markerStatus": "stale",
+              "markerStatus": "unverified",
               "missingMarkers": [
                 {
                   "label": "男子 400 米个人混合泳 保持者",
@@ -2473,11 +2489,11 @@
             {
               "title": "World Aquatics Records",
               "url": "https://www.worldaquatics.com/swimming/records",
-              "lastCheckedAt": "2026-12-17T21:15:14.095Z",
-              "httpStatus": 200,
-              "reachable": true,
+              "lastCheckedAt": "2026-12-18T00:44:27.766Z",
+              "httpStatus": 401,
+              "reachable": false,
               "finalUrl": "https://www.worldaquatics.com/swimming/records",
-              "markerStatus": "stale",
+              "markerStatus": "unverified",
               "missingMarkers": [
                 {
                   "label": "女子 400 米个人混合泳 保持者",
@@ -2502,9 +2518,9 @@
         {
           "title": "World Aquatics Records",
           "url": "https://www.worldaquatics.com/swimming/records",
-          "lastCheckedAt": "2026-12-17T21:15:14.095Z",
-          "httpStatus": 200,
-          "reachable": true,
+          "lastCheckedAt": "2026-12-18T00:44:27.766Z",
+          "httpStatus": 401,
+          "reachable": false,
           "finalUrl": "https://www.worldaquatics.com/swimming/records",
           "markerStatus": "unverified",
           "missingMarkers": []
@@ -2515,9 +2531,9 @@
   ],
   "refresh": {
     "intervalMs": 3600000,
-    "checkedAt": "2026-12-17T21:15:23.481Z",
+    "checkedAt": "2026-12-18T00:44:37.398Z",
     "sourceCount": 26,
-    "reachableCount": 19,
-    "failedCount": 7
+    "reachableCount": 15,
+    "failedCount": 11
   }
 }
